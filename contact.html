@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact PALMORA Real Estate - Schedule a consultation with Dubai's premier property experts">
+    <title>Contact Us | PALMORA</title>
+
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">PALMORA</a>
+
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="buy.html">Buy</a>
+                <a href="rent.html">Rent</a>
+                <a href="off-plan.html">Off-Plan</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="section-dark"
+        style="padding-top: calc(var(--nav-height) + var(--space-20)); padding-bottom: var(--space-16);">
+        <div class="container">
+            <div class="text-center reveal">
+                <h1 class="mb-4">Let's Talk About Your Future</h1>
+                <p
+                    style="font-size: var(--font-size-xl); color: var(--color-text-muted-light); max-width: 800px; margin: 0 auto;">
+                    Connect with our expert team to discuss your Dubai real estate goals. We're here to guide you every
+                    step of the way.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT METHODS -->
+    <section class="section-graphite">
+        <div class="container">
+            <div class="grid grid-3 gap-6">
+                <div class="card text-center reveal hover-lift">
+                    <div style="font-size: 3rem; color: var(--color-accent-teal); margin-bottom: var(--space-4);">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="mb-3">Call Us</h3>
+                    <p class="text-muted mb-4">Speak with our team directly</p>
+                    <a href="tel:+97143210987"
+                        style="color: var(--color-accent-teal); font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold);">+971
+                        4 321 0987</a>
+                </div>
+
+                <div class="card text-center reveal reveal-delay-1 hover-lift">
+                    <div style="font-size: 3rem; color: var(--color-accent-teal); margin-bottom: var(--space-4);">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="mb-3">Email Us</h3>
+                    <p class="text-muted mb-4">Get a response within 24 hours</p>
+                    <a href="mailto:info@palmora.ae"
+                        style="color: var(--color-accent-teal); font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold);">info@palmora.ae</a>
+                </div>
+
+                <div class="card text-center reveal reveal-delay-2 hover-lift">
+                    <div style="font-size: 3rem; color: var(--color-accent-teal); margin-bottom: var(--space-4);">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="mb-3">Visit Us</h3>
+                    <p class="text-muted mb-4">Drop by our office</p>
+                    <p
+                        style="color: var(--color-accent-teal); font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold);">
+                        Downtown Dubai, UAE</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section class="section-dark">
+        <div class="container">
+            <div class="grid grid-2 gap-12" style="align-items: start;">
+                <!-- Contact Form -->
+                <div class="reveal">
+                    <h2 class="mb-6">Send Us a Message</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+971 50 123 4567"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest" class="form-label">I'm Interested In *</label>
+                            <select id="interest" name="interest" class="form-select" required>
+                                <option value="">Select an option</option>
+                                <option value="buy">Buying a Property</option>
+                                <option value="rent">Renting a Property</option>
+                                <option value="invest">Investment Opportunities</option>
+                                <option value="offplan">Off-Plan Properties</option>
+                                <option value="sell">Selling My Property</option>
+                                <option value="consult">General Consultation</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget" class="form-label">Budget Range</label>
+                            <select id="budget" name="budget" class="form-select">
+                                <option value="">Select budget (optional)</option>
+                                <option value="1m">Under AED 1M</option>
+                                <option value="1-3m">AED 1M - 3M</option>
+                                <option value="3-5m">AED 3M - 5M</option>
+                                <option value="5-10m">AED 5M - 10M</option>
+                                <option value="10m+">AED 10M+</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" name="message" class="form-textarea"
+                                placeholder="Tell us about your requirements..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info & Map -->
+                <div class="reveal reveal-delay-1">
+                    <div class="card" style="padding: var(--space-8); margin-bottom: var(--space-6);">
+                        <h3 class="mb-6">Office Hours</h3>
+                        <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+                            <div
+                                style="display: flex; justify-content: space-between; padding-bottom: var(--space-3); border-bottom: 1px solid var(--glass-border);">
+                                <span style="color: var(--color-text-muted-light);">Monday - Friday</span>
+                                <span
+                                    style="color: var(--color-text-heading-platinum); font-weight: var(--font-weight-semibold);">9:00
+                                    AM - 6:00 PM</span>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; padding-bottom: var(--space-3); border-bottom: 1px solid var(--glass-border);">
+                                <span style="color: var(--color-text-muted-light);">Saturday</span>
+                                <span
+                                    style="color: var(--color-text-heading-platinum); font-weight: var(--font-weight-semibold);">10:00
+                                    AM - 4:00 PM</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="color: var(--color-text-muted-light);">Sunday</span>
+                                <span
+                                    style="color: var(--color-text-heading-platinum); font-weight: var(--font-weight-semibold);">Closed</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card" style="padding: var(--space-8);">
+                        <h3 class="mb-6">Why Choose PALMORA?</h3>
+                        <ul
+                            style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--space-4);">
+                            <li style="display: flex; align-items: start; gap: var(--space-3);">
+                                <i class="fas fa-check-circle"
+                                    style="color: var(--color-accent-teal); font-size: 1.25rem; margin-top: 2px;"></i>
+                                <span style="color: var(--color-text-body-light);">
+                                    <strong style="color: var(--color-text-heading-platinum);">Expert Team:</strong>
+                                    Over 50 years of combined experience in Dubai real estate
+                                </span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: var(--space-3);">
+                                <i class="fas fa-check-circle"
+                                    style="color: var(--color-accent-teal); font-size: 1.25rem; margin-top: 2px;"></i>
+                                <span style="color: var(--color-text-body-light);">
+                                    <strong style="color: var(--color-text-heading-platinum);">Exclusive
+                                        Access:</strong> Private listings and off-market opportunities
+                                </span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: var(--space-3);">
+                                <i class="fas fa-check-circle"
+                                    style="color: var(--color-accent-teal); font-size: 1.25rem; margin-top: 2px;"></i>
+                                <span style="color: var(--color-text-body-light);">
+                                    <strong style="color: var(--color-text-heading-platinum);">End-to-End
+                                        Service:</strong> From search to handover and beyond
+                                </span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: var(--space-3);">
+                                <i class="fas fa-check-circle"
+                                    style="color: var(--color-accent-teal); font-size: 1.25rem; margin-top: 2px;"></i>
+                                <span style="color: var(--color-text-body-light);">
+                                    <strong style="color: var(--color-text-heading-platinum);">Multilingual
+                                        Support:</strong> Service in English, Arabic, Russian, Chinese
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section-light">
+        <div class="container-narrow">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: var(--space-6);">
+                <div class="reveal"
+                    style="background: white; padding: var(--space-6); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+                    <h4 style="color: var(--color-text-body-dark); margin-bottom: var(--space-3);">Can foreigners buy
+                        property in Dubai?</h4>
+                    <p style="color: var(--color-text-muted); margin-bottom: 0;">Yes! Foreign nationals can purchase
+                        freehold properties in designated areas of Dubai with full ownership rights. Our team can guide
+                        you through the process.</p>
+                </div>
+
+                <div class="reveal reveal-delay-1"
+                    style="background: white; padding: var(--space-6); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+                    <h4 style="color: var(--color-text-body-dark); margin-bottom: var(--space-3);">What are the typical
+                        agent fees?</h4>
+                    <p style="color: var(--color-text-muted); margin-bottom: 0;">Standard agent commission is 2% for
+                        buyers and 5% for renters, typically paid by the seller or landlord. We'll discuss all costs
+                        upfront with complete transparency.</p>
+                </div>
+
+                <div class="reveal reveal-delay-2"
+                    style="background: white; padding: var(--space-6); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+                    <h4 style="color: var(--color-text-body-dark); margin-bottom: var(--space-3);">How long does the
+                        buying process take?</h4>
+                    <p style="color: var(--color-text-muted); margin-bottom: 0;">For ready properties, the process
+                        typically takes 2-4 weeks from offer to handover. Off-plan purchases follow the developer's
+                        timeline with staged payments.</p>
+                </div>
+
+                <div class="reveal reveal-delay-3"
+                    style="background: white; padding: var(--space-6); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+                    <h4 style="color: var(--color-text-body-dark); margin-bottom: var(--space-3);">Do you offer property
+                        management services?</h4>
+                    <p style="color: var(--color-text-muted); margin-bottom: 0;">Yes, we provide comprehensive property
+                        management including tenant sourcing, maintenance, and rent collection for landlords and
+                        investors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="section-dark">
+        <div class="container text-center">
+            <div class="reveal">
+                <h2 class="mb-6">Ready to Get Started?</h2>
+                <p
+                    style="font-size: var(--font-size-lg); color: var(--color-text-muted-light); max-width: 700px; margin: 0 auto var(--space-8);">
+                    Schedule a complimentary consultation with one of our property experts today.
+                </p>
+                <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+                    <a href="tel:+97143210987" class="btn btn-primary btn-lg">
+                        <i class="fas fa-phone" style="margin-right: 8px;"></i>
+                        Call Now
+                    </a>
+                    <a href="https://wa.me/971501234567" class="btn btn-secondary btn-lg">
+                        <i class="fab fa-whatsapp" style="margin-right: 8px;"></i>
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">PALMORA</div>
+                    <p class="footer-desc">Dubai's premier real estate brokerage, delivering exceptional service and
+                        premium properties to discerning clients worldwide.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="buy.html">Buy</a>
+                        <a href="rent.html">Rent</a>
+                        <a href="off-plan.html">Off-Plan</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a href="#">Property Sales</a>
+                        <a href="#">Property Rentals</a>
+                        <a href="#">Investment Consulting</a>
+                        <a href="#">Property Management</a>
+                        <a href="#">Market Analysis</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <div class="footer-links">
+                        <a href="tel:+97143210987"><i class="fas fa-phone"></i> +971 4 321 0987</a>
+                        <a href="mailto:info@palmora.ae"><i class="fas fa-envelope"></i> info@palmora.ae</a>
+                        <a href="#"><i class="fas fa-map-marker-alt"></i> Downtown Dubai, UAE</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 PALMORA Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

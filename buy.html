@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Buy luxury properties in Dubai - Villas, Apartments, Penthouses | PALMORA Real Estate">
+    <title>Buy Property in Dubai | PALMORA</title>
+
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">PALMORA</a>
+
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="buy.html" class="active">Buy</a>
+                <a href="rent.html">Rent</a>
+                <a href="off-plan.html">Off-Plan</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="section-dark"
+        style="padding-top: calc(var(--nav-height) + var(--space-20)); padding-bottom: var(--space-16);">
+        <div class="container">
+            <div class="text-center reveal">
+                <h1 class="mb-4">Buy Your Dream Property</h1>
+                <p
+                    style="font-size: var(--font-size-xl); color: var(--color-text-muted-light); max-width: 800px; margin: 0 auto;">
+                    Explore Dubai's finest selection of luxury villas, apartments, and penthouses in the most
+                    prestigious neighborhoods</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEARCH & FILTER SECTION -->
+    <section class="section-graphite" style="padding: var(--space-12) 0;">
+        <div class="container">
+            <div class="card reveal" style="padding: var(--space-8);">
+                <div class="grid grid-4 gap-4">
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label for="searchInput" class="form-label">Search Location</label>
+                        <input type="text" id="searchInput" class="form-input" placeholder="Downtown, Marina, Palm...">
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label for="propertyType" class="form-label">Property Type</label>
+                        <select id="propertyType" class="form-select">
+                            <option value="all">All Types</option>
+                            <option value="villa">Villa</option>
+                            <option value="apartment">Apartment</option>
+                            <option value="penthouse">Penthouse</option>
+                            <option value="townhouse">Townhouse</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label for="bedrooms" class="form-label">Bedrooms</label>
+                        <select id="bedrooms" class="form-select">
+                            <option value="all">Any</option>
+                            <option value="1">1 Bed</option>
+                            <option value="2">2 Beds</option>
+                            <option value="3">3 Beds</option>
+                            <option value="4">4+ Beds</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label for="priceRange" class="form-label">Max Price: <span id="priceValue">AED
+                                25.0M</span></label>
+                        <input type="range" id="priceRange" min="1000000" max="25000000" step="1000000" value="25000000"
+                            style="width: 100%; height: 40px; cursor: pointer;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED SECTION -->
+    <section class="section-dark">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Listings</h2>
+                <p>Hand-picked premium properties available now</p>
+            </div>
+
+            <div class="grid grid-3 gap-6">
+                <!-- Property 1 -->
+                <div class="card property-card reveal" data-category="villa" data-price="24500000">
+                    <div class="img-hover-zoom">
+                        <img src="images/property_villa_1767432710291.png" alt="Luxury Villa" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-price">AED 24.5M</div>
+                        <div class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Palm Jumeirah</span>
+                        </div>
+                        <h3>Beachfront Luxury Villa</h3>
+                        <p>Stunning 6-bedroom villa with private beach access, infinity pool, and spectacular views</p>
+                        <div class="card-meta">
+                            <div class="card-meta-item">
+                                <i class="fas fa-bed"></i>
+                                <span>6 Beds</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-bath"></i>
+                                <span>7 Baths</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>12,500 sqft</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Schedule
+                            Viewing</a>
+                    </div>
+                </div>
+
+                <!-- Property 2 -->
+                <div class="card property-card reveal reveal-delay-1" data-category="penthouse" data-price="18200000">
+                    <div class="img-hover-zoom">
+                        <img src="images/property_apartment_1767432724511.png" alt="Penthouse" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-price">AED 18.2M</div>
+                        <div class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Downtown Dubai</span>
+                        </div>
+                        <h3>Sky-High Penthouse</h3>
+                        <p>Exclusive 4-bedroom penthouse with panoramic Burj Khalifa views</p>
+                        <div class="card-meta">
+                            <div class="card-meta-item">
+                                <i class="fas fa-bed"></i>
+                                <span>4 Beds</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-bath"></i>
+                                <span>5 Baths</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>8,200 sqft</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Schedule
+                            Viewing</a>
+                    </div>
+                </div>
+
+                <!-- Property 3 -->
+                <div class="card property-card reveal reveal-delay-2" data-category="apartment" data-price="3800000">
+                    <div class="img-hover-zoom">
+                        <img src="images/property_tower_1767432738480.png" alt="Marina Apartment" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-price">AED 3.8M</div>
+                        <div class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Dubai Marina</span>
+                        </div>
+                        <h3>Modern Marina Residence</h3>
+                        <p>Contemporary 2-bedroom apartment with marina views and premium finishes</p>
+                        <div class="card-meta">
+                            <div class="card-meta-item">
+                                <i class="fas fa-bed"></i>
+                                <span>2 Beds</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-bath"></i>
+                                <span>3 Baths</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>2,100 sqft</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Schedule
+                            Viewing</a>
+                    </div>
+                </div>
+
+                <!-- Property 4 -->
+                <div class="card property-card reveal" data-category="villa" data-price="15800000">
+                    <div class="img-hover-zoom">
+                        <img src="images/property_villa_1767432710291.png" alt="Emirates Hills Villa" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-price">AED 15.8M</div>
+                        <div class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Emirates Hills</span>
+                        </div>
+                        <h3>Golf Course Villa</h3>
+                        <p>Magnificent 5-bedroom villa overlooking the championship golf course</p>
+                        <div class="card-meta">
+                            <div class="card-meta-item">
+                                <i class="fas fa-bed"></i>
+                                <span>5 Beds</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-bath"></i>
+                                <span>6 Baths</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>10,200 sqft</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Schedule
+                            Viewing</a>
+                    </div>
+                </div>
+
+                <!-- Property 5 -->
+                <div class="card property-card reveal reveal-delay-1" data-category="apartment" data-price="5200000">
+                    <div class="img-hover-zoom">
+                        <img src="images/property_apartment_1767432724511.png" alt="Apartment" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-price">AED 5.2M</div>
+                        <div class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Business Bay</span>
+                        </div>
+                        <h3>Luxury Canal Apartment</h3>
+                        <p>Sophisticated 3-bedroom residence with canal and Burj Khalifa views</p>
+                        <div class="card-meta">
+                            <div class="card-meta-item">
+                                <i class="fas fa-bed"></i>
+                                <span>3 Beds</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-bath"></i>
+                                <span>4 Baths</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>3,500 sqft</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Schedule
+                            Viewing</a>
+                    </div>
+                </div>
+
+                <!-- Property 6 -->
+                <div class="card property-card reveal reveal-delay-2" data-category="penthouse" data-price="22500000">
+                    <div class="img-hover-zoom">
+                        <img src="images/property_tower_1767432738480.png" alt="Penthouse" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-price">AED 22.5M</div>
+                        <div class="card-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bluewaters Island</span>
+                        </div>
+                        <h3>Waterfront Penthouse</h3>
+                        <p>Ultra-luxury 5-bedroom penthouse with private terrace and ocean views</p>
+                        <div class="card-meta">
+                            <div class="card-meta-item">
+                                <i class="fas fa-bed"></i>
+                                <span>5 Beds</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-bath"></i>
+                                <span>6 Baths</span>
+                            </div>
+                            <div class="card-meta-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>9,800 sqft</span>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Schedule
+                            Viewing</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="section-light">
+        <div class="container text-center">
+            <div class="reveal">
+                <h2 class="mb-6">Didn't Find What You're Looking For?</h2>
+                <p
+                    style="font-size: var(--font-size-lg); color: var(--color-text-muted); max-width: 700px; margin: 0 auto var(--space-8);">
+                    Our team has access to exclusive off-market properties. Contact us to discuss your specific
+                    requirements.
+                </p>
+                <a href="contact.html" class="btn btn-primary btn-lg">Get Personalized Recommendations</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">PALMORA</div>
+                    <p class="footer-desc">Dubai's premier real estate brokerage, delivering exceptional service and
+                        premium properties to discerning clients worldwide.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="buy.html">Buy</a>
+                        <a href="rent.html">Rent</a>
+                        <a href="off-plan.html">Off-Plan</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a href="#">Property Sales</a>
+                        <a href="#">Property Rentals</a>
+                        <a href="#">Investment Consulting</a>
+                        <a href="#">Property Management</a>
+                        <a href="#">Market Analysis</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <div class="footer-links">
+                        <a href="tel:+97143210987"><i class="fas fa-phone"></i> +971 4 321 0987</a>
+                        <a href="mailto:info@palmora.ae"><i class="fas fa-envelope"></i> info@palmora.ae</a>
+                        <a href="#"><i class="fas fa-map-marker-alt"></i> Downtown Dubai, UAE</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 PALMORA Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
